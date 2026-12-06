@@ -12,9 +12,33 @@
   "app": {
     "windows": [
       {
-        "title": "zenith-apex",
-        "width": 800,
-        "height": 600
+        "label": "main",
+        "title": "Zenith Apex",
+        "width": 180,
+        "height": 62,
+        "minWidth": 160,
+        "minHeight": 54,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": true,
+        "shadow": false
+      },
+      {
+        "label": "settings",
+        "url": "index.html?view=settings",
+        "title": "Zenith Apex — Control Center",
+        "width": 780,
+        "height": 580,
+        "minWidth": 720,
+        "minHeight": 520,
+        "center": true,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true,
+        "shadow": false,
+        "visible": false
       }
     ],
     "security": {

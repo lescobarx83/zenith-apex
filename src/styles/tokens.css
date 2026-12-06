@@ -1,0 +1,224 @@
+:root {
+  color-scheme: dark;
+  --zenith-glass-alpha: 0.9;
+  /* Zenith Gloss Design System — Obsidian Dark (Default) */
+  --zenith-bg-base: #0a0b0f;
+  --zenith-bg-glass: rgba(11, 12, 17, var(--zenith-glass-alpha));
+  --zenith-bg-elevated: rgba(255, 255, 255, 0.045);
+  --zenith-bg-control: rgba(18, 20, 28, 0.88);
+  --zenith-bg-select: #12141c;
+  --zenith-bg-select-hover: #191c28;
+  --zenith-bg-hover: rgba(255, 255, 255, 0.085);
+  --zenith-bg-user-bubble: rgba(167, 139, 250, 0.14);
+  --zenith-bg-code: rgba(6, 7, 11, 0.86);
+  --zenith-bg-settings: rgba(10, 11, 16, 0.96);
+  --zenith-bg-settings-card: rgba(18, 20, 28, 0.68);
+  --zenith-bg-settings-footer: rgba(8, 9, 13, 0.78);
+
+  --zenith-gloss-sheen: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(255, 255, 255, 0.015) 40%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+  --zenith-border: rgba(255, 255, 255, 0.11);
+  --zenith-border-subtle: rgba(255, 255, 255, 0.07);
+  --zenith-border-active: rgba(167, 139, 250, 0.48);
+  --zenith-specular-edge: rgba(255, 255, 255, 0.16);
+  --zenith-shadow-gloss:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.16),
+    0 10px 22px -6px rgba(0, 0, 0, 0.52);
+  --zenith-blur: blur(22px) saturate(150%);
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular,
+    Menlo, Monaco, Consolas, monospace;
+  --zenith-font-active: var(--font-sans);
+  --zenith-font-size: 13px;
+
+  --zenith-text-primary: #f4f4f7;
+  --zenith-text-secondary: #9ca3af;
+  --zenith-text-muted: #6b7280;
+  --zenith-title-gradient: linear-gradient(
+    120deg,
+    #f4f4f7 20%,
+    var(--zenith-accent-violet) 68%,
+    var(--zenith-accent-cyan) 100%
+  );
+
+  /* Light Accents & Telemetry */
+  --zenith-accent-violet: #a78bfa;
+  --zenith-accent-indigo: #8b5cf6;
+  --zenith-accent-emerald: #34d399;
+  --zenith-accent-cyan: #60a5fa;
+  --zenith-accent-error: #f87171;
+  --zenith-accent-primary-soft: rgba(167, 139, 250, 0.18);
+  --zenith-warning-bg: rgba(251, 191, 36, 0.1);
+  --zenith-warning-border: rgba(251, 191, 36, 0.3);
+  --zenith-warning-text: #fcd34d;
+  --zenith-error-bg: rgba(248, 113, 113, 0.1);
+  --zenith-error-border: rgba(248, 113, 113, 0.34);
+  --zenith-on-accent: #0b0c11;
+
+  /* Organic Spring Physics */
+  --zenith-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --zenith-morph-duration: 260ms;
+  --zenith-fast-duration: 160ms;
+
+  /* Scrollbar Tokens */
+  --scrollbar-thumb: rgba(255, 255, 255, 0.24);
+  --scrollbar-track: transparent;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  /* Zenith Gloss Design System — Frosted Pearl Light */
+  --zenith-bg-base: #eef2f7;
+  --zenith-bg-glass: rgba(246, 248, 252, var(--zenith-glass-alpha));
+  --zenith-bg-elevated: rgba(15, 23, 42, 0.045);
+  --zenith-bg-control: rgba(255, 255, 255, 0.85);
+  --zenith-bg-select: #ffffff;
+  --zenith-bg-select-hover: #f1f5f9;
+  --zenith-bg-hover: rgba(15, 23, 42, 0.08);
+  --zenith-bg-user-bubble: rgba(124, 58, 237, 0.1);
+  --zenith-bg-code: rgba(241, 245, 249, 0.94);
+  --zenith-bg-settings: rgba(247, 249, 253, 0.97);
+  --zenith-bg-settings-card: rgba(255, 255, 255, 0.8);
+  --zenith-bg-settings-footer: rgba(241, 245, 249, 0.9);
+
+  --zenith-gloss-sheen: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.25) 45%,
+    rgba(15, 23, 42, 0.03) 100%
+  );
+  --zenith-border: rgba(15, 23, 42, 0.12);
+  --zenith-border-subtle: rgba(15, 23, 42, 0.075);
+  --zenith-border-active: rgba(124, 58, 237, 0.45);
+  --zenith-specular-edge: rgba(255, 255, 255, 0.92);
+  --zenith-shadow-gloss:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.92),
+    0 8px 20px -6px rgba(15, 23, 42, 0.18);
+
+  --zenith-text-primary: #0f172a;
+  --zenith-text-secondary: #475569;
+  --zenith-text-muted: #64748b;
+  --zenith-title-gradient: linear-gradient(
+    120deg,
+    #0f172a 20%,
+    var(--zenith-accent-violet) 68%,
+    var(--zenith-accent-cyan) 100%
+  );
+
+  --zenith-accent-violet: #7c3aed;
+  --zenith-accent-indigo: #6d28d9;
+  --zenith-accent-emerald: #059669;
+  --zenith-accent-cyan: #2563eb;
+  --zenith-accent-error: #dc2626;
+  --zenith-accent-primary-soft: rgba(124, 58, 237, 0.12);
+  --zenith-warning-bg: rgba(245, 158, 11, 0.12);
+  --zenith-warning-border: rgba(217, 119, 6, 0.35);
+  --zenith-warning-text: #b45309;
+  --zenith-error-bg: rgba(220, 38, 38, 0.08);
+  --zenith-error-border: rgba(220, 38, 38, 0.3);
+  --zenith-on-accent: #ffffff;
+
+  --scrollbar-thumb: rgba(15, 23, 42, 0.22);
+}
+
+/* Accent Color Palettes */
+:root[data-accent="cyan"] {
+  --zenith-accent-violet: #38bdf8;
+  --zenith-accent-indigo: #0284c7;
+  --zenith-accent-primary-soft: rgba(56, 189, 248, 0.18);
+  --zenith-border-active: rgba(56, 189, 248, 0.5);
+  --zenith-bg-user-bubble: rgba(56, 189, 248, 0.14);
+}
+:root[data-theme="light"][data-accent="cyan"] {
+  --zenith-accent-violet: #0284c7;
+  --zenith-accent-indigo: #0369a1;
+  --zenith-accent-primary-soft: rgba(2, 132, 199, 0.12);
+  --zenith-bg-user-bubble: rgba(2, 132, 199, 0.1);
+}
+
+:root[data-accent="emerald"] {
+  --zenith-accent-violet: #34d399;
+  --zenith-accent-indigo: #059669;
+  --zenith-accent-primary-soft: rgba(52, 211, 153, 0.18);
+  --zenith-border-active: rgba(52, 211, 153, 0.5);
+  --zenith-bg-user-bubble: rgba(52, 211, 153, 0.14);
+}
+:root[data-theme="light"][data-accent="emerald"] {
+  --zenith-accent-violet: #059669;
+  --zenith-accent-indigo: #047857;
+  --zenith-accent-primary-soft: rgba(5, 150, 105, 0.12);
+  --zenith-bg-user-bubble: rgba(5, 150, 105, 0.1);
+}
+
+:root[data-accent="rose"] {
+  --zenith-accent-violet: #fb7185;
+  --zenith-accent-indigo: #e11d48;
+  --zenith-accent-primary-soft: rgba(251, 113, 133, 0.18);
+  --zenith-border-active: rgba(251, 113, 133, 0.5);
+  --zenith-bg-user-bubble: rgba(251, 113, 133, 0.14);
+}
+:root[data-theme="light"][data-accent="rose"] {
+  --zenith-accent-violet: #e11d48;
+  --zenith-accent-indigo: #be123c;
+  --zenith-accent-primary-soft: rgba(225, 29, 72, 0.12);
+  --zenith-bg-user-bubble: rgba(225, 29, 72, 0.1);
+}
+
+:root[data-accent="amber"] {
+  --zenith-accent-violet: #fbbf24;
+  --zenith-accent-indigo: #d97706;
+  --zenith-accent-primary-soft: rgba(251, 191, 36, 0.18);
+  --zenith-border-active: rgba(251, 191, 36, 0.52);
+  --zenith-bg-user-bubble: rgba(251, 191, 36, 0.14);
+}
+:root[data-theme="light"][data-accent="amber"] {
+  --zenith-accent-violet: #d97706;
+  --zenith-accent-indigo: #b45309;
+  --zenith-accent-primary-soft: rgba(217, 119, 6, 0.12);
+  --zenith-bg-user-bubble: rgba(217, 119, 6, 0.1);
+}
+
+:root[data-accent="mono"] {
+  --zenith-accent-violet: #e5e7eb;
+  --zenith-accent-indigo: #9ca3af;
+  --zenith-accent-primary-soft: rgba(229, 231, 235, 0.16);
+  --zenith-border-active: rgba(229, 231, 235, 0.45);
+  --zenith-bg-user-bubble: rgba(229, 231, 235, 0.11);
+}
+:root[data-theme="light"][data-accent="mono"] {
+  --zenith-accent-violet: #1e293b;
+  --zenith-accent-indigo: #0f172a;
+  --zenith-accent-primary-soft: rgba(30, 41, 59, 0.1);
+  --zenith-bg-user-bubble: rgba(30, 41, 59, 0.08);
+  --zenith-on-accent: #ffffff;
+}
+
+/* Typography Presets */
+:root[data-font="mono"] {
+  --zenith-font-active: var(--font-mono);
+}
+:root[data-font="rounded"] {
+  --zenith-font-active: "Nunito", "Quicksand", "Plus Jakarta Sans", ui-rounded,
+    system-ui, sans-serif;
+}
+:root[data-font="system"] {
+  --zenith-font-active: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+:root[data-font-size="sm"] {
+  --zenith-font-size: 12px;
+}
+:root[data-font-size="md"] {
+  --zenith-font-size: 13px;
+}
+:root[data-font-size="lg"] {
+  --zenith-font-size: 14px;
+}
